@@ -1,0 +1,51 @@
+FirstName,LastName,Email,Phone,Title,Department,MailingCity,MailingState,MailingCountry
+Sarah,Johnson,sarah.johnson@acmeglobal.com,415-555-1001,VP of Engineering,Engineering,San Francisco,CA,US
+Michael,Chen,michael.chen@pinnaclehg.com,212-555-1002,Chief Medical Officer,Medical,New York,NY,US
+Jennifer,Williams,jennifer.williams@meridianmfg.com,312-555-1003,Director of Operations,Operations,Chicago,IL,US
+David,Martinez,david.martinez@vertexfs.com,617-555-1004,Senior Portfolio Manager,Investment Management,Boston,MA,US
+Emily,Rodriguez,emily.rodriguez@horizoncomm.com,310-555-1005,VP of Sales,Sales,Los Angeles,CA,US
+James,Thompson,james.thompson@pacificretail.com,206-555-1006,Store Operations Manager,Retail Operations,Seattle,WA,US
+Amanda,Davis,amanda.davis@shieldins.com,404-555-1007,Claims Director,Claims,Atlanta,GA,US
+Robert,Wilson,robert.wilson@novatech.com,503-555-1008,CTO,Technology,Portland,OR,US
+Lisa,Anderson,lisa.anderson@summiths.com,713-555-1009,Chief Nursing Officer,Nursing,Houston,TX,US
+Christopher,Taylor,christopher.taylor@ironcladmfg.com,216-555-1010,Plant Manager,Manufacturing,Cleveland,OH,US
+Jessica,Brown,jessica.brown@atlascapital.com,415-555-1011,Managing Partner,Private Equity,San Francisco,CA,US
+Daniel,Garcia,daniel.garcia@spectrumtel.com,646-555-1012,Network Architect,Engineering,New York,NY,US
+Michelle,Lee,michelle.lee@urbanretail.com,312-555-1013,E-commerce Director,Digital,Chicago,IL,US
+Brian,Harris,brian.harris@guardianlife.com,617-555-1014,Underwriting Manager,Underwriting,Boston,MA,US
+Stephanie,Clark,stephanie.clark@quantumlabs.com,512-555-1015,Head of AI Research,R&D,Austin,TX,US
+Andrew,Lewis,andrew.lewis@biovista.com,858-555-1016,Research Director,R&D,San Diego,CA,US
+Nicole,Walker,nicole.walker@sterlingfab.com,313-555-1017,Quality Assurance Lead,Quality,Detroit,MI,US
+Kevin,Robinson,kevin.robinson@cornerstonewealth.com,202-555-1018,Financial Advisor,Advisory,Washington,DC,US
+Laura,King,laura.king@relaynetworks.com,720-555-1019,Infrastructure Manager,Network Operations,Denver,CO,US
+Matthew,Wright,matthew.wright@evergreenretail.com,503-555-1020,Sustainability Director,Corporate,Portland,OR,US
+Rachel,Scott,rachel.scott@safeharborins.com,612-555-1021,Risk Assessment Analyst,Risk,Minneapolis,MN,US
+Thomas,Green,thomas.green@datastream.com,408-555-1022,VP of Product,Product,San Jose,CA,US
+Heather,Adams,heather.adams@vitalcare.com,615-555-1023,Practice Manager,Administration,Nashville,TN,US
+William,Baker,william.baker@forgeindustrial.com,414-555-1024,Automation Engineer,Engineering,Milwaukee,WI,US
+Megan,Nelson,megan.nelson@apexbanking.com,704-555-1025,Branch Manager,Retail Banking,Charlotte,NC,US
+Steven,Carter,steven.carter@connectplus.com,305-555-1026,Content Strategist,Marketing,Miami,FL,US
+Ashley,Mitchell,ashley.mitchell@freshmart.com,602-555-1027,Supply Chain Manager,Logistics,Phoenix,AZ,US
+Jason,Perez,jason.perez@patriotins.com,860-555-1028,Actuarial Director,Actuarial,Hartford,CT,US
+Christina,Roberts,christina.roberts@cloudnine.com,425-555-1029,Senior Developer,Engineering,Bellevue,WA,US
+Ryan,Turner,ryan.turner@medtechinno.com,919-555-1030,Biomedical Engineer,Engineering,Raleigh,NC,US
+Kelly,Phillips,kelly.phillips@titanmfg.com,317-555-1031,Production Manager,Manufacturing,Indianapolis,IN,US
+Mark,Campbell,mark.campbell@keystonefin.com,215-555-1032,Loan Officer,Lending,Philadelphia,PA,US
+Samantha,Parker,samantha.parker@wavelink.com,469-555-1033,IoT Solutions Architect,Solutions,Dallas,TX,US
+Eric,Evans,eric.evans@brighthorizons.com,303-555-1034,Merchandising VP,Merchandising,Denver,CO,US
+Angela,Edwards,angela.edwards@libertympartners.com,410-555-1035,Reinsurance Analyst,Reinsurance,Baltimore,MD,US
+Patrick,Collins,patrick.collins@cybervault.com,571-555-1036,Security Architect,Security,Arlington,VA,US
+Diana,Stewart,diana.stewart@healthbridge.com,480-555-1037,Clinic Director,Clinical,Scottsdale,AZ,US
+Joseph,Sanchez,joseph.sanchez@precisionparts.com,513-555-1038,QC Inspector,Quality Control,Cincinnati,OH,US
+Kimberly,Morris,kimberly.morris@vanguardinvest.com,212-555-1039,Fund Manager,Asset Management,New York,NY,US
+Brandon,Rogers,brandon.rogers@netbridge.com,801-555-1040,Field Technician Lead,Field Services,Salt Lake City,UT,US
+Vanessa,Reed,vanessa.reed@trendsetterfashion.com,310-555-1041,Fashion Buyer,Purchasing,Los Angeles,CA,US
+Gregory,Cook,gregory.cook@coastalins.com,904-555-1042,Catastrophe Modeler,Analytics,Jacksonville,FL,US
+Natalie,Morgan,natalie.morgan@innovatetech.com,650-555-1043,Research Scientist,Research,Palo Alto,CA,US
+Aaron,Bell,aaron.bell@premierhealth.com,614-555-1044,IT Director,IT,Columbus,OH,US
+Courtney,Murphy,courtney.murphy@robustmfg.com,816-555-1045,Lean Six Sigma Manager,Process Improvement,Kansas City,MO,US
+Scott,Bailey,scott.bailey@firstchoicefin.com,619-555-1046,Member Services Lead,Member Services,San Diego,CA,US
+Tiffany,Rivera,tiffany.rivera@unifiedcomm.com,919-555-1047,Solutions Engineer,Sales Engineering,Raleigh,NC,US
+Marcus,Cooper,marcus.cooper@valuemaxstores.com,210-555-1048,Regional Manager,Operations,San Antonio,TX,US
+Katherine,Richardson,katherine.richardson@sentinelrisk.com,314-555-1049,Risk Consultant,Consulting,St. Louis,MO,US
+Derek,Howard,derek.howard@bluewave.com,512-555-1050,Data Scientist,Analytics,Austin,TX,US

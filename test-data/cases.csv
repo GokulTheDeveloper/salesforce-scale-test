@@ -1,0 +1,51 @@
+Subject,Description,Status,Priority,Origin,Type
+Unable to access account dashboard,Customer reports error 500 when loading account dashboard after recent update,New,High,Phone,Problem
+Request for product pricing update,Customer requesting updated pricing for Q3 2026 enterprise license renewal,New,Medium,Email,Question
+Integration API returning timeout errors,REST API calls timing out after 30 seconds during peak hours,New,Critical,Website,Problem
+Feature request - bulk export capability,Customer needs ability to export more than 10000 records at once,New,Low,Email,Feature Request
+Login authentication failure on mobile,Mobile app login fails with SSO - works on desktop browser,Working,High,Mobile Device,Problem
+Invoice discrepancy for June billing cycle,Customer billed incorrectly - shows duplicate charge for premium tier,Escalated,Critical,Phone,Problem
+Training request for new admin features,New admin needs onboarding training for recently deployed modules,New,Low,Email,Question
+Data migration assistance needed,Customer migrating from legacy system needs help with data mapping,Working,Medium,Website,Question
+Performance degradation during peak hours,Page load times exceeding 8 seconds between 9-11 AM EST daily,New,High,Chat,Problem
+Custom report not generating correctly,Scheduled report showing zero results despite data existing in system,New,Medium,Email,Problem
+Password reset not sending email,Multiple users reporting password reset emails not being received,Working,Critical,Phone,Problem
+Request for additional user licenses,Department expansion requires 25 additional standard user licenses,New,Low,Email,Question
+API rate limit exceeded during sync,Nightly data sync hitting API limits and failing at 60% completion,New,High,Website,Problem
+Workflow automation not triggering,Approval workflow for deals over 50K stopped firing after last deploy,Escalated,Critical,Phone,Problem
+Help with custom dashboard creation,Customer wants guidance building executive KPI dashboard,New,Low,Chat,Question
+SSL certificate expiration warning,System showing certificate warnings when accessing secure endpoints,New,High,Email,Problem
+Bulk data update request,Need to update 5000 contact records with new territory assignments,Working,Medium,Website,Question
+Unable to attach files to records,File upload functionality returning permission denied error,New,High,Phone,Problem
+Request for sandbox refresh,Development team needs sandbox refreshed from production for testing,New,Medium,Email,Question
+Calendar sync issues with Outlook,Salesforce events not syncing to Outlook calendar since last update,Working,Medium,Chat,Problem
+Report export formatting broken,CSV exports including HTML tags in field values,New,Low,Email,Problem
+Need help configuring email templates,Marketing team needs branded email templates set up for campaigns,New,Low,Phone,Question
+Database query performance issue,SOQL queries on large objects taking over 15 seconds to return,New,Critical,Website,Problem
+User permission set assignment error,Cannot assign permission set - receiving field integrity exception,Working,High,Phone,Problem
+Request for data retention policy setup,Compliance team needs automated data archival after 24 months,New,Medium,Email,Feature Request
+Mobile app crashing on record detail view,iOS app crashes when opening opportunity records with many products,New,High,Mobile Device,Problem
+Help setting up automated notifications,Need email alerts when deal stage changes to Negotiation or Closed,New,Low,Chat,Question
+Duplicate detection not working properly,System allowing duplicate account creation despite matching rules,Escalated,High,Phone,Problem
+Request for API documentation access,Partner developer needs access to REST API documentation portal,New,Low,Email,Question
+Search functionality returning stale results,Global search showing deleted records in results,Working,Medium,Website,Problem
+Unable to create new custom fields,Object limit error when trying to add custom fields to Contact,New,Medium,Phone,Problem
+Scheduled job execution failure,Nightly batch Apex job failing with governor limit exception,New,Critical,Email,Problem
+Need help with validation rule logic,Complex cross-object validation rule producing unexpected behavior,New,Medium,Chat,Question
+Print view layout misaligned,Record print layout cutting off right side content on standard paper,New,Low,Email,Problem
+SSO configuration assistance needed,Setting up SAML 2.0 SSO with Azure Active Directory,Working,High,Website,Question
+Mass email delivery failures,Campaign emails bouncing with temporary delivery failure,Escalated,Critical,Phone,Problem
+Request for field history tracking,Finance team needs audit trail on Amount and Stage fields,New,Medium,Email,Feature Request
+Community portal login issues,Partner community users getting session expired error immediately,New,High,Website,Problem
+Help with process builder migration,Need to convert Process Builder automations to Flow before deadline,Working,Medium,Chat,Question
+Lightning page layout not displaying,Custom Lightning record page showing blank after component update,New,High,Phone,Problem
+Chatter feed performance slow,Chatter feed taking 10+ seconds to load on group pages,New,Medium,Email,Problem
+Need org health check review,Annual review of org limits utilization and optimization,New,Low,Website,Question
+Connected app authentication failure,OAuth2 refresh token flow returning invalid_grant error,New,Critical,Email,Problem
+Request for data loader guidance,Admin needs help with bulk upsert operation using external IDs,New,Low,Phone,Question
+Report snapshot scheduling issues,Historical trending report not capturing weekly snapshots,Working,Medium,Email,Problem
+Page layout assignment discrepancy,Sales team seeing service record type layout instead of sales layout,New,Medium,Phone,Problem
+Approval process stuck in pending,Multiple records stuck in pending approval with no assigned approver,Escalated,High,Website,Problem
+Need help with sharing rule setup,Configure criteria-based sharing for regional account access,New,Medium,Chat,Question
+Lightning component rendering error,Custom LWC throwing aura_proddebug error in console,New,High,Email,Problem
+Recycle bin records auto-purging early,Records disappearing from recycle bin before 15-day retention period,New,Medium,Phone,Problem

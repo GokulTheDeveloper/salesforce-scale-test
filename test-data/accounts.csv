@@ -1,0 +1,51 @@
+Name,Phone,Website,Industry,BillingCity,BillingState,BillingCountry,Type,NumberOfEmployees,Description
+Acme Global Solutions,415-555-0101,https://www.acmeglobal.com,Technology,San Francisco,CA,US,Customer - Direct,2500,Enterprise technology solutions provider
+Pinnacle Healthcare Group,212-555-0102,https://www.pinnaclehg.com,Healthcare & Life Sciences,New York,NY,US,Customer - Direct,8500,Leading healthcare services network
+Meridian Manufacturing Corp,312-555-0103,https://www.meridianmfg.com,Manufacturing,Chicago,IL,US,Customer - Channel,4200,Industrial manufacturing and supply chain
+Vertex Financial Services,617-555-0104,https://www.vertexfs.com,Financial Services,Boston,MA,US,Customer - Direct,6800,Investment and wealth management firm
+Horizon Communications Inc,310-555-0105,https://www.horizoncomm.com,Communications,Los Angeles,CA,US,Customer - Direct,3100,Telecommunications infrastructure provider
+Pacific Retail Group,206-555-0106,https://www.pacificretail.com,Retail,Seattle,WA,US,Customer - Channel,5400,Multi-brand retail chain operator
+Shield Insurance Partners,404-555-0107,https://www.shieldins.com,Insurance,Atlanta,GA,US,Customer - Direct,1800,Property and casualty insurance broker
+NovaTech Industries,503-555-0108,https://www.novatech.com,Technology,Portland,OR,US,Prospect,950,Cloud infrastructure startup
+Summit Health Systems,713-555-0109,https://www.summiths.com,Healthcare & Life Sciences,Houston,TX,US,Customer - Direct,12000,Regional hospital network and clinics
+Ironclad Manufacturing,216-555-0110,https://www.ironcladmfg.com,Manufacturing,Cleveland,OH,US,Customer - Direct,3800,Precision component manufacturer
+Atlas Capital Group,415-555-0111,https://www.atlascapital.com,Financial Services,San Francisco,CA,US,Prospect,450,Venture capital and private equity
+Spectrum Telecom,646-555-0112,https://www.spectrumtel.com,Communications,New York,NY,US,Customer - Channel,7200,Enterprise networking solutions
+Urban Retail Brands,312-555-0113,https://www.urbanretail.com,Retail,Chicago,IL,US,Customer - Direct,2800,E-commerce and brick-and-mortar retailer
+Guardian Life Insurance,617-555-0114,https://www.guardianlife.com,Insurance,Boston,MA,US,Customer - Direct,5600,Life and disability insurance provider
+Quantum Software Labs,512-555-0115,https://www.quantumlabs.com,Technology,Austin,TX,US,Customer - Direct,1600,AI and machine learning solutions
+BioVista Research,858-555-0116,https://www.biovista.com,Healthcare & Life Sciences,San Diego,CA,US,Prospect,720,Pharmaceutical research and development
+Sterling Fabrication,313-555-0117,https://www.sterlingfab.com,Manufacturing,Detroit,MI,US,Customer - Channel,2200,Custom metal fabrication services
+Cornerstone Wealth Mgmt,202-555-0118,https://www.cornerstonewealth.com,Financial Services,Washington,DC,US,Customer - Direct,980,Financial planning and advisory
+Relay Networks Inc,720-555-0119,https://www.relaynetworks.com,Communications,Denver,CO,US,Customer - Direct,1400,5G network infrastructure
+Evergreen Retail Co,503-555-0120,https://www.evergreenretail.com,Retail,Portland,OR,US,Prospect,3200,Sustainable retail marketplace
+SafeHarbor Insurance,612-555-0121,https://www.safeharborins.com,Insurance,Minneapolis,MN,US,Customer - Direct,2600,Commercial insurance solutions
+DataStream Technologies,408-555-0122,https://www.datastream.com,Technology,San Jose,CA,US,Customer - Direct,4100,Data analytics and BI platform
+Vital Care Medical,615-555-0123,https://www.vitalcare.com,Healthcare & Life Sciences,Nashville,TN,US,Customer - Direct,9200,Outpatient care and telemedicine
+Forge Industrial Systems,414-555-0124,https://www.forgeindustrial.com,Manufacturing,Milwaukee,WI,US,Customer - Direct,1900,Automation and control systems
+Apex Banking Corp,704-555-0125,https://www.apexbanking.com,Financial Services,Charlotte,NC,US,Customer - Channel,11000,Regional banking and lending
+ConnectPlus Media,305-555-0126,https://www.connectplus.com,Communications,Miami,FL,US,Prospect,680,Digital media and content delivery
+FreshMart Groceries,602-555-0127,https://www.freshmart.com,Retail,Phoenix,AZ,US,Customer - Direct,4500,Grocery and fresh food delivery
+Patriot Insurance Group,860-555-0128,https://www.patriotins.com,Insurance,Hartford,CT,US,Customer - Direct,3400,Multi-line insurance carrier
+CloudNine Software,425-555-0129,https://www.cloudnine.com,Technology,Bellevue,WA,US,Customer - Direct,2100,Enterprise SaaS platform
+MedTech Innovations,919-555-0130,https://www.medtechinno.com,Healthcare & Life Sciences,Raleigh,NC,US,Customer - Direct,1350,Medical device manufacturer
+Titan Manufacturing LLC,317-555-0131,https://www.titanmfg.com,Manufacturing,Indianapolis,IN,US,Customer - Channel,5100,Heavy equipment manufacturer
+Keystone Financial,215-555-0132,https://www.keystonefin.com,Financial Services,Philadelphia,PA,US,Customer - Direct,2900,Mortgage and lending services
+WaveLink Communications,469-555-0133,https://www.wavelink.com,Communications,Dallas,TX,US,Customer - Direct,1750,IoT connectivity solutions
+Bright Horizons Retail,303-555-0134,https://www.brighthorizons.com,Retail,Denver,CO,US,Customer - Direct,6100,Home goods and lifestyle brand
+Liberty Mutual Partners,410-555-0135,https://www.libertympartners.com,Insurance,Baltimore,MD,US,Prospect,4800,Reinsurance and risk management
+CyberVault Security,571-555-0136,https://www.cybervault.com,Technology,Arlington,VA,US,Customer - Direct,890,Cybersecurity solutions provider
+HealthBridge Clinics,480-555-0137,https://www.healthbridge.com,Healthcare & Life Sciences,Scottsdale,AZ,US,Customer - Direct,3600,Urgent care and primary care clinics
+Precision Parts Inc,513-555-0138,https://www.precisionparts.com,Manufacturing,Cincinnati,OH,US,Customer - Direct,2700,Aerospace parts supplier
+Vanguard Investments,212-555-0139,https://www.vanguardinvest.com,Financial Services,New York,NY,US,Customer - Direct,15000,Asset management and mutual funds
+NetBridge Telecom,801-555-0140,https://www.netbridge.com,Communications,Salt Lake City,UT,US,Customer - Channel,1200,Fiber optic network provider
+TrendSetter Fashion,310-555-0141,https://www.trendsetterfashion.com,Retail,Los Angeles,CA,US,Customer - Direct,1800,Fashion retail and e-commerce
+Coastal Insurance Co,904-555-0142,https://www.coastalins.com,Insurance,Jacksonville,FL,US,Customer - Direct,2100,Flood and property insurance
+InnovateTech Corp,650-555-0143,https://www.innovatetech.com,Technology,Palo Alto,CA,US,Prospect,340,Deep tech and AI research
+Premier Health Network,614-555-0144,https://www.premierhealth.com,Healthcare & Life Sciences,Columbus,OH,US,Customer - Direct,7800,Integrated delivery network
+Robust Manufacturing,816-555-0145,https://www.robustmfg.com,Manufacturing,Kansas City,MO,US,Customer - Direct,3300,Consumer goods manufacturing
+FirstChoice Financial,619-555-0146,https://www.firstchoicefin.com,Financial Services,San Diego,CA,US,Customer - Direct,1500,Credit union and retail banking
+Unified Communications LLC,919-555-0147,https://www.unifiedcomm.com,Communications,Raleigh,NC,US,Customer - Direct,2400,UCaaS and collaboration tools
+ValueMax Stores,210-555-0148,https://www.valuemaxstores.com,Retail,San Antonio,TX,US,Customer - Channel,8900,Discount retail chain
+Sentinel Risk Solutions,314-555-0149,https://www.sentinelrisk.com,Insurance,St. Louis,MO,US,Customer - Direct,1600,Enterprise risk consulting
+BlueWave Analytics,512-555-0150,https://www.bluewave.com,Technology,Austin,TX,US,Customer - Direct,750,Business intelligence and reporting
